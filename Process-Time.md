@@ -9,8 +9,6 @@ _Production Environment_ is a cloud environment where software is deployed to pr
 ## Trunk-Based
 Trunk-based development (TBD) is a branching model and methodology for software development where development teams merge every new feature, bug fix, or other code change to one central branch in the version control system. This one branch is called `trunk`, `mainline` or `main`.
 
-<img width="948" alt="image" src="https://github.com/data-driven-value-stream/.github/assets/6351780/2bf93a83-65f9-4905-8a95-517bcb5702f5">
-
 ### Azure DevOps Example
 https://dev.azure.com/worldpwn/process-time/_build?definitionId=2
 
