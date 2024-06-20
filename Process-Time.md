@@ -12,5 +12,14 @@ Trunk-based development (TBD) is a branching model and methodology for software 
 <img width="948" alt="image" src="https://github.com/data-driven-value-stream/.github/assets/6351780/2bf93a83-65f9-4905-8a95-517bcb5702f5">
 
 ## Git Flow
+Essentially, Gitflow gives us a set of rules for how to work with individual Git branches by assigning specific roles and defining how they interact. Because it was developed with the project release in mind, it varies widely from project to project and should ideally mirror your own development needs.
 
- 
+Gitflow’s main distinguishing factor is that, instead of making use of a single master branch, it uses multiple branches running in parallel to record your project’s unique history.
+
+### Azure DevOps Example
+https://dev.azure.com/worldpwn/process-time/_build?definitionId=3&_a=summary
+<img width="586" alt="image" src="https://github.com/data-driven-value-stream/.github/assets/6351780/46333a1d-6a68-45ba-a360-040f773876e2">
+
+
+### Process Time (successful scenario)
+<img width="1235" alt="image" src="https://github.com/data-driven-value-stream/.github/assets/6351780/5feb226e-c9a5-4842-b59f-e6094b48338d">
