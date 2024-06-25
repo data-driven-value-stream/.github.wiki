@@ -29,3 +29,9 @@ https://dev.azure.com/worldpwn/process-time/_build?definitionId=3&_a=summary
 
 ### Process Time (successful scenario)
 <img width="1235" alt="image" src="https://github.com/data-driven-value-stream/.github/assets/6351780/5feb226e-c9a5-4842-b59f-e6094b48338d">
+
+### Azure DevOps Examples
+#### 1
+<img width="1176" alt="image" src="https://github.com/data-driven-value-stream/.github/assets/6351780/6949a168-a2d2-4f3b-b015-5a60137bf6b5">
+In this example, "run a" is the first run in the `development` environment before "run c", which was the last successful run to `production`.
+So, process time will be from the first commit in PR to "run a" to "run b".
